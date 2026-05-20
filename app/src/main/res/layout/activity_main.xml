@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EEF2F6">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/appTitleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Secure Mobile Banking"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#102A43"
+            android:gravity="center"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Application is locked"
+            android:textSize="18sp"
+            android:textColor="#334E68"
+            android:gravity="center"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/loginButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Login with Biometrics"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:layout_marginBottom="24dp" />
+
+        <LinearLayout
+            android:id="@+id/bankingDashboard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/welcomeText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome, Rares!"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#102A43"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:id="@+id/balanceText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Current balance: 5,250 RON"
+                android:textSize="20sp"
+                android:textColor="#006644"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Recent transactions"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#102A43"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:id="@+id/transactionsText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="- Salary received: +3,500 RON\n- Supermarket payment: -145 RON\n- Internet bill: -80 RON\n- ATM withdrawal: -300 RON"
+                android:textSize="16sp"
+                android:textColor="#334E68"
+                android:lineSpacingExtra="6dp"
+                android:layout_marginBottom="20dp" />
+
+            <Button
+                android:id="@+id/transferButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Simulate Transfer" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/lifecycleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lifecycle events will appear here."
+            android:textSize="14sp"
+            android:textColor="#627D98"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>
